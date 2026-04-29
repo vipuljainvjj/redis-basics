@@ -12,5 +12,4 @@ public class RedisBasicsApplication {
 		SpringApplication.run(RedisBasicsApplication.class, args);
 	}
 
-    public record Expense (BigDecimal electricityBill, BigDecimal broadbandBill,BigDecimal grocery,BigDecimal dineout) {}
 }
